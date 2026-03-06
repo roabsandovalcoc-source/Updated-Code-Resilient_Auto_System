@@ -1,0 +1,5 @@
+// Initialize React App
+<script type="text/babel">
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+</script>

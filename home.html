@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resilient Car Tint & Upholstery | Home</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Homepage Styles -->
+    <link rel="stylesheet" href="styles/homepage.css">
+</head>
+
+<body class="hp-body">
+
+    <!-- ════════════════════════════════════════════════
+         NAVIGATION BAR
+         ════════════════════════════════════════════════ -->
+    <nav class="hp-navbar" role="navigation">
+        <!-- Brand / Logo -->
+        <a href="#home" class="hp-navbar__brand">
+            <!-- Place your logo at: assets/images/logo.png -->
+            <img src="assets/images/logo.png" alt="Resilient Logo" class="hp-navbar__logo"
+                 onerror="this.style.display='none'">
+            <div class="hp-navbar__title">
+                <span>Resilient</span> Car Tint<br>& Upholstery
+            </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="hp-nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="hp-nav-help-wrapper">
+                <a href="#" class="hp-nav-help-trigger"><i class="ph-bold ph-question"></i> Help <i class="ph-bold ph-caret-up hp-help-caret"></i></a>
+                <div class="hp-help-dropdown">
+                    <a href="#faq"><i class="ph-bold ph-chat-circle-dots"></i> FAQ</a>
+                    <a href="#guide"><i class="ph-bold ph-book-open"></i> Booking Guide</a>
+                </div>
+            </li>
+            <li><a href="index.html?view=admin_login" class="hp-nav-admin"><i class="ph-bold ph-shield-check"></i> Admin</a></li>
+        </ul>
+
+        <!-- Mobile Hamburger -->
+        <button class="hp-hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="hp-mobile-overlay"></div>
+
+    <!-- Mobile Slide-Out Menu -->
+    <div class="hp-mobile-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#cars">Cars</a>
+        <a href="#contact">Contact</a>
+        <a href="#faq" class="hp-mobile-help-link"><i class="ph-bold ph-chat-circle-dots"></i> FAQ</a>
+        <a href="#guide" class="hp-mobile-help-link"><i class="ph-bold ph-book-open"></i> Booking Guide</a>
+        <a href="index.html?view=admin_login" class="hp-mobile-admin"><i class="ph-bold ph-shield-check"></i> Admin Login</a>
+    </div>
+
+
+    <!-- ════════════════════════════════════════════════
+         HERO SECTION
+         ════════════════════════════════════════════════ -->
+    <section id="home" class="hp-hero">
+        <!-- Background layers -->
+        <div class="hp-hero__bg">
+            <div class="hp-hero__bg-image"></div>
+            <div class="hp-hero__particles"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="hp-hero__content">
+            <p class="hp-hero__subtitle">Premium Auto Care Services</p>
+            <h1 class="hp-hero__title">
+                ELEVATE YOUR<br>
+                <span class="highlight">CAR'S STYLE</span>
+            </h1>
+            <p class="hp-hero__desc">
+                Professional window tinting and premium upholstery services in Cagayan de Oro City.
+                We bring precision, quality, and unmatched craftsmanship to every vehicle.
+            </p>
+            <div class="hp-hero__cta">
+                <a href="index.html?view=customer" class="hp-btn hp-btn--primary">
+                    <i class="ph-bold ph-lightning"></i> Book Now
+                </a>
+                <a href="#about" class="hp-btn hp-btn--outline">
+                    <i class="ph-bold ph-info"></i> Learn More
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="hp-hero__scroll">
+            <span>Scroll</span>
+            <div class="hp-hero__scroll-line"></div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════════════
+         ABOUT SECTION
+         ════════════════════════════════════════════════ -->
+    <section id="about" class="hp-section hp-about">
+        <div class="hp-section__header hp-reveal">
+            <span class="hp-section__label">Who We Are</span>
+            <h2 class="hp-section__title">About Us</h2>
+            <div class="hp-section__divider"></div>
+        </div>
+
+        <div class="hp-about__grid">
+            <!-- Image Side -->
+            <div class="hp-about__image-wrapper hp-reveal hp-reveal--left">
+                <img src="assets/images/sedan.png" alt="Our Work" class="hp-about__image">
+            </div>
+
+            <!-- Text Side -->
+            <div class="hp-about__text hp-reveal hp-reveal--right">
+                <h3>Resilient <span>Car Tint & Upholstery</span></h3>
+                <p>
+                    At Resilient Car Tint & Upholstery, we are passionate about transforming vehicles
+                    with top-tier window tinting and custom upholstery solutions. Based in Cagayan de Oro City,
+                    we have built a reputation for precision, durability, and premium craftsmanship.
+                </p>
+                <p>
+                    Our team of skilled technicians uses industry-leading materials — from high-performance
+                    Nano Ceramic tints to luxurious custom seat covers. Whether you drive a sedan, SUV, or van,
+                    we provide services tailored to your vehicle's exact needs, ensuring a finish that 
+                    exceeds expectations.
+                </p>
+                <p>
+                    We take pride in every project, treating each vehicle as if it were our own.
+                    Your satisfaction and your ride's transformation are at the heart of everything we do.
+                </p>
+
+                <!-- Feature Grid -->
+                <div class="hp-about__features">
+                    <div class="hp-about__feature">
+                        <div class="hp-about__feature-icon">
+                            <i class="ph-bold ph-shield-check"></i>
+                        </div>
+                        <span class="hp-about__feature-text">Quality Guaranteed</span>
+                    </div>
+                    <div class="hp-about__feature">
+                        <div class="hp-about__feature-icon">
+                            <i class="ph-bold ph-sun-dim"></i>
+                        </div>
+                        <span class="hp-about__feature-text">UV & Heat Protection</span>
+                    </div>
+                    <div class="hp-about__feature">
+                        <div class="hp-about__feature-icon">
+                            <i class="ph-bold ph-car"></i>
+                        </div>
+                        <span class="hp-about__feature-text">All Vehicle Types</span>
+                    </div>
+                    <div class="hp-about__feature">
+                        <div class="hp-about__feature-icon">
+                            <i class="ph-bold ph-star"></i>
+                        </div>
+                        <span class="hp-about__feature-text">Premium Materials</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════════════
+         CARS / SLIDER SECTION
+         ════════════════════════════════════════════════ -->
+    <section id="cars" class="hp-section hp-cars">
+        <div class="hp-section__header hp-reveal">
+            <span class="hp-section__label">Our Services</span>
+            <h2 class="hp-section__title">Vehicles We Service</h2>
+            <div class="hp-section__divider"></div>
+        </div>
+
+        <div class="hp-slider">
+            <div class="hp-slider__track">
+
+                <!-- Slide 1: Sedan -->
+                <div class="hp-slider__slide">
+                    <div class="hp-slider__card">
+                        <div class="hp-slider__image-wrapper">
+                            <img src="assets/images/sedan.png" alt="Sedan" class="hp-slider__image">
+                        </div>
+                        <div class="hp-slider__info">
+                            <div class="hp-slider__type">Sedan</div>
+                            <h3>Sedan Packages</h3>
+                            <p>
+                                Compact to mid-size sedans get the full treatment — from premium Black Series tint
+                                starting at ₱2,500 to top-of-the-line Nano Ceramic for ultimate heat rejection.
+                                Upholstery designs available in all styles.
+                            </p>
+                            <div class="hp-slider__services">
+                                <span class="hp-slider__service-tag">Window Tinting</span>
+                                <span class="hp-slider__service-tag">Seat Upholstery</span>
+                                <span class="hp-slider__service-tag">UV Protection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: SUV -->
+                <div class="hp-slider__slide">
+                    <div class="hp-slider__card">
+                        <div class="hp-slider__image-wrapper">
+                            <img src="assets/images/suv.png" alt="SUV" class="hp-slider__image">
+                        </div>
+                        <div class="hp-slider__info">
+                            <div class="hp-slider__type">SUV</div>
+                            <h3>SUV Packages</h3>
+                            <p>
+                                From compact crossovers to full-size SUVs, we deliver window tinting with prices
+                                starting at ₱3,500 and custom upholstery options for spacious interiors. 
+                                Built tough for larger vehicles.
+                            </p>
+                            <div class="hp-slider__services">
+                                <span class="hp-slider__service-tag">Window Tinting</span>
+                                <span class="hp-slider__service-tag">Full Interior</span>
+                                <span class="hp-slider__service-tag">Heat Rejection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Van -->
+                <div class="hp-slider__slide">
+                    <div class="hp-slider__card">
+                        <div class="hp-slider__image-wrapper">
+                            <img src="assets/images/van.png" alt="Van" class="hp-slider__image">
+                        </div>
+                        <div class="hp-slider__info">
+                            <div class="hp-slider__type">Van</div>
+                            <h3>Van Packages</h3>
+                            <p>
+                                Minivans and full-size vans require expert handling due to their larger window 
+                                areas and expansive interiors. Tint starting at ₱4,500 and premium upholstery 
+                                to cover every seat with precision.
+                            </p>
+                            <div class="hp-slider__services">
+                                <span class="hp-slider__service-tag">Window Tinting</span>
+                                <span class="hp-slider__service-tag">Custom Upholstery</span>
+                                <span class="hp-slider__service-tag">Nano Ceramic</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Slider Controls -->
+            <div class="hp-slider__controls">
+                <button class="hp-slider__btn hp-slider__btn--prev" aria-label="Previous slide">
+                    <i class="ph-bold ph-caret-left"></i>
+                </button>
+                <div class="hp-slider__dots">
+                    <div class="hp-slider__dot active" data-slide="0"></div>
+                    <div class="hp-slider__dot" data-slide="1"></div>
+                    <div class="hp-slider__dot" data-slide="2"></div>
+                </div>
+                <button class="hp-slider__btn hp-slider__btn--next" aria-label="Next slide">
+                    <i class="ph-bold ph-caret-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════════════
+         CONTACT SECTION
+         ════════════════════════════════════════════════ -->
+    <section id="contact" class="hp-section hp-contact">
+        <div class="hp-section__header hp-reveal">
+            <span class="hp-section__label">Get In Touch</span>
+            <h2 class="hp-section__title">Contact Us</h2>
+            <div class="hp-section__divider"></div>
+        </div>
+
+        <div class="hp-contact__grid">
+            <!-- Contact Info -->
+            <div class="hp-contact__info hp-reveal hp-reveal--left">
+                <div class="hp-contact__info-text">
+                    <h3>Let's <span>Connect</span></h3>
+                    <p>
+                        Ready to upgrade your ride? Get in touch with us today. We're always happy to answer
+                        questions, provide quotes, and schedule your next appointment.
+                    </p>
+                </div>
+
+                <div class="hp-contact__items">
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/CDOCarTintandGeneralUpholstery" target="_blank" rel="noopener noreferrer" class="hp-contact__item">
+                        <div class="hp-contact__item-icon">
+                            <i class="ph-bold ph-facebook-logo"></i>
+                        </div>
+                        <div class="hp-contact__item-content">
+                            <h4>Facebook Page</h4>
+                            <p>CDO Car Tint and General Upholstery</p>
+                        </div>
+                    </a>
+
+                    <!-- Phone -->
+                    <a href="tel:09551478758" class="hp-contact__item">
+                        <div class="hp-contact__item-icon">
+                            <i class="ph-bold ph-phone"></i>
+                        </div>
+                        <div class="hp-contact__item-content">
+                            <h4>Contact Number</h4>
+                            <p>0955 147 8758</p>
+                        </div>
+                    </a>
+
+                    <!-- Email -->
+                    <a href="mailto:arabalakirvy@gmail.com" class="hp-contact__item">
+                        <div class="hp-contact__item-icon">
+                            <i class="ph-bold ph-envelope"></i>
+                        </div>
+                        <div class="hp-contact__item-content">
+                            <h4>Email Address</h4>
+                            <p>arabalakirvy@gmail.com</p>
+                        </div>
+                    </a>
+
+                    <!-- Location -->
+                    <div class="hp-contact__item">
+                        <div class="hp-contact__item-icon">
+                            <i class="ph-bold ph-map-pin"></i>
+                        </div>
+                        <div class="hp-contact__item-content">
+                            <h4>Location</h4>
+                            <p>Zone 4A Igpit, fronting Igpit Cockpit Arena</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Embed -->
+            <div class="hp-contact__map hp-reveal hp-reveal--right">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15818.94!2d124.6!3d8.48!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32fff2d5!2sIgpit%2C%20Opol%2C%20Misamis%20Oriental!5e0!3m2!1sen!2sph!4v1700000000000!5m2!1sen!2sph"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Resilient Car Tint Location">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════════════
+         FAQ SECTION
+         ════════════════════════════════════════════════ -->
+    <section id="faq" class="hp-section hp-faq">
+        <div class="hp-section__header hp-reveal">
+            <span class="hp-section__label">Need Help?</span>
+            <h2 class="hp-section__title">Frequently Asked Questions</h2>
+            <div class="hp-section__divider"></div>
+        </div>
+
+        <div class="hp-faq__container hp-reveal">
+            <div class="hp-faq-list">
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>What services do you offer?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>We specialize in <strong>professional window tinting</strong> and <strong>premium car upholstery</strong> services. Our packages include Black Series, Grey Series, Nano Ceramic, and combination deals for sedans, SUVs, and vans.</p>
+                    </div>
+                </div>
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>How do I book an appointment?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>Click the <strong>"Book Now"</strong> button on the homepage or navigate to the Customer Portal. Fill in your details, select a service, pick your preferred date and time, then submit. You'll receive a confirmation once your booking is approved.</p>
+                    </div>
+                </div>
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>What vehicle types do you service?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>We service <strong>Sedans, SUVs, and Vans</strong> of all makes and models. Each vehicle type has tailored pricing and packages to ensure the best fit and finish.</p>
+                    </div>
+                </div>
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>How long does window tinting take?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>Typical window tinting takes <strong>2–4 hours</strong> depending on your vehicle size and the tint package selected. Nano Ceramic applications may take slightly longer due to the precision required.</p>
+                    </div>
+                </div>
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>What are your tint package options?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>We offer several tint packages:</p>
+                        <ul>
+                            <li><strong>Black Series</strong> — Affordable classic tint with solid UV protection</li>
+                            <li><strong>Grey Series</strong> — Mid-tier with enhanced heat rejection</li>
+                            <li><strong>Nano Ceramic</strong> — Premium with maximum heat rejection and clarity</li>
+                            <li><strong>Combo Packages</strong> — Tint + upholstery bundles at discounted rates</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>Can I cancel or reschedule my booking?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>Yes! You can contact us via our <strong>Facebook page</strong> or call us at <strong>0955 147 8758</strong> to reschedule or cancel your appointment. We recommend notifying us at least 24 hours in advance.</p>
+                    </div>
+                </div>
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>Where are you located?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>We are located at <strong>Zone 4A Igpit, fronting Igpit Cockpit Arena, Opol, Misamis Oriental</strong>. You can find us on the map in the Contact section of this page.</p>
+                    </div>
+                </div>
+
+                <div class="hp-faq-item">
+                    <button class="hp-faq-question">
+                        <span>Do you offer warranties on your services?</span>
+                        <i class="ph-bold ph-caret-down"></i>
+                    </button>
+                    <div class="hp-faq-answer">
+                        <p>Yes, all our tinting and upholstery services come with a <strong>quality guarantee</strong>. We use industry-leading materials and stand behind every job we complete. Contact us if you experience any issues.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════════════
+         BOOKING GUIDE SECTION
+         ════════════════════════════════════════════════ -->
+    <section id="guide" class="hp-section hp-guide-section">
+        <div class="hp-section__header hp-reveal">
+            <span class="hp-section__label">Step-by-Step</span>
+            <h2 class="hp-section__title">Booking Guide</h2>
+            <div class="hp-section__divider"></div>
+        </div>
+
+        <div class="hp-guide__container hp-reveal">
+            <div class="hp-guide__intro">
+                <p>Follow these simple steps to schedule your car tinting or upholstery service with us. The whole process takes just a few minutes!</p>
+            </div>
+
+            <div class="hp-guide__steps">
+
+                <div class="hp-guide__step hp-reveal hp-reveal--left">
+                    <div class="hp-guide__step-number">1</div>
+                    <div class="hp-guide__step-content">
+                        <h4>Go to the Customer Portal</h4>
+                        <p>Click the <strong>"Book Now"</strong> button on the homepage hero section, or navigate directly to the Customer Portal from the main system page.</p>
+                    </div>
+                </div>
+
+                <div class="hp-guide__step hp-reveal hp-reveal--right">
+                    <div class="hp-guide__step-number">2</div>
+                    <div class="hp-guide__step-content">
+                        <h4>Fill In Your Personal Details</h4>
+                        <p>Enter your <strong>full name</strong>, <strong>contact number</strong>, and <strong>email address</strong>. This helps us reach you for booking confirmation and updates.</p>
+                    </div>
+                </div>
+
+                <div class="hp-guide__step hp-reveal hp-reveal--left">
+                    <div class="hp-guide__step-number">3</div>
+                    <div class="hp-guide__step-content">
+                        <h4>Select Your Vehicle Type</h4>
+                        <p>Choose from <strong>Sedan</strong>, <strong>SUV</strong>, or <strong>Van</strong>. Pricing and available services adjust automatically based on your vehicle type.</p>
+                    </div>
+                </div>
+
+                <div class="hp-guide__step hp-reveal hp-reveal--right">
+                    <div class="hp-guide__step-number">4</div>
+                    <div class="hp-guide__step-content">
+                        <h4>Choose Your Service & Package</h4>
+                        <p>Select from services like <strong>Window Tinting</strong> (Black Series, Grey Series, Nano Ceramic) or <strong>Upholstery</strong>. Combo packages are also available at discounted rates.</p>
+                    </div>
+                </div>
+
+                <div class="hp-guide__step hp-reveal hp-reveal--left">
+                    <div class="hp-guide__step-number">5</div>
+                    <div class="hp-guide__step-content">
+                        <h4>Pick Your Preferred Date & Time</h4>
+                        <p>Select an available <strong>date</strong> and <strong>time slot</strong> that works for you. Our system will show you open slots so you can plan around your schedule.</p>
+                    </div>
+                </div>
+
+                <div class="hp-guide__step hp-reveal hp-reveal--right">
+                    <div class="hp-guide__step-number">6</div>
+                    <div class="hp-guide__step-content">
+                        <h4>Review & Submit Your Booking</h4>
+                        <p>Double-check all your details — name, vehicle, service, date, and time. Once everything looks good, click <strong>"Submit Booking"</strong> to complete your appointment request.</p>
+                    </div>
+                </div>
+
+                <div class="hp-guide__step hp-reveal hp-reveal--left">
+                    <div class="hp-guide__step-number">7</div>
+                    <div class="hp-guide__step-content">
+                        <h4>Receive Your Booking Receipt</h4>
+                        <p>After submitting your booking, a <strong>booking receipt</strong> will appear on screen with your appointment details. <strong>Take a screenshot</strong> of the receipt for your personal records. Our team will review your booking and confirm it. If there are any issues, we'll contact you directly.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hp-guide__tip hp-reveal">
+                <div class="hp-guide__tip-icon"><i class="ph-bold ph-lightbulb"></i></div>
+                <div>
+                    <strong>Pro Tip:</strong> Book at least 1–2 days in advance for the best available time slots. For questions, contact us via Facebook or call <strong>0955 147 8758</strong>.
+                </div>
+            </div>
+
+            <div class="hp-guide__cta hp-reveal">
+                <a href="index.html?view=customer" class="hp-btn hp-btn--primary">
+                    <i class="ph-bold ph-lightning"></i> Book Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════════════
+         FOOTER
+         ════════════════════════════════════════════════ -->
+    <footer class="hp-footer">
+        <div class="hp-footer__content">
+            <p class="hp-footer__copy">
+                &copy; 2026 <span>Resilient Car Tint & Upholstery</span>. All rights reserved.
+            </p>
+            <div class="hp-footer__socials">
+                <a href="https://www.facebook.com/CDOCarTintandGeneralUpholstery" target="_blank" rel="noopener noreferrer"
+                   class="hp-footer__social" title="Facebook">
+                    <i class="ph-bold ph-facebook-logo"></i>
+                </a>
+                <a href="tel:09551478758" class="hp-footer__social" title="Call Us">
+                    <i class="ph-bold ph-phone"></i>
+                </a>
+                <a href="mailto:arabalakirvy@gmail.com" class="hp-footer__social" title="Email">
+                    <i class="ph-bold ph-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Homepage JavaScript -->
+    <script src="assets/js/homepage.js"></script>
+
+</body>
+</html>

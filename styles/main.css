@@ -1,0 +1,209 @@
+/* ================================================
+   RESILIENT AUTO SYSTEM - Main Stylesheet
+   Master CSS File - Imports All Modules
+   ================================================ */
+
+/*
+   CSS Architecture:
+   ================
+   1. variables.css    - Design tokens & CSS custom properties
+   2. animations.css   - Keyframes & animation utilities
+   3. layout.css       - Page layouts & structural components
+   4. typography.css   - Text styles & font utilities
+   5. components.css   - Reusable UI component styles
+*/
+
+/* ============================================
+   MODULE IMPORTS
+   ============================================ */
+
+@import url('./variables.css');
+@import url('./animations.css');
+@import url('./layout.css');
+@import url('./typography.css');
+@import url('./components.css');
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Visibility */
+.visible { visibility: visible; }
+.invisible { visibility: hidden; }
+.opacity-0 { opacity: 0; }
+.opacity-50 { opacity: 0.5; }
+.opacity-100 { opacity: 1; }
+
+/* Positioning */
+.relative { position: relative; }
+.absolute { position: absolute; }
+.fixed { position: fixed; }
+.sticky { position: sticky; }
+
+.inset-0 { inset: 0; }
+.top-0 { top: 0; }
+.right-0 { right: 0; }
+.bottom-0 { bottom: 0; }
+.left-0 { left: 0; }
+
+/* Z-Index */
+.z-0 { z-index: 0; }
+.z-10 { z-index: 10; }
+.z-20 { z-index: 20; }
+.z-30 { z-index: 30; }
+.z-40 { z-index: 40; }
+.z-50 { z-index: 50; }
+
+/* Overflow */
+.overflow-hidden { overflow: hidden; }
+.overflow-auto { overflow: auto; }
+.overflow-scroll { overflow: scroll; }
+.overflow-x-auto { overflow-x: auto; }
+.overflow-y-auto { overflow-y: auto; }
+
+/* Border Radius */
+.rounded { border-radius: var(--radius-md); }
+.rounded-sm { border-radius: var(--radius-sm); }
+.rounded-lg { border-radius: var(--radius-lg); }
+.rounded-xl { border-radius: var(--radius-xl); }
+.rounded-2xl { border-radius: var(--radius-2xl); }
+.rounded-full { border-radius: var(--radius-full); }
+
+/* Width & Height */
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.min-h-screen { min-height: 100vh; }
+.max-w-sm { max-width: 24rem; }
+.max-w-md { max-width: 28rem; }
+.max-w-lg { max-width: 32rem; }
+.max-w-xl { max-width: 36rem; }
+.max-w-2xl { max-width: 42rem; }
+.max-w-4xl { max-width: 56rem; }
+.max-w-6xl { max-width: 72rem; }
+.max-w-7xl { max-width: 80rem; }
+
+/* Cursor */
+.cursor-pointer { cursor: pointer; }
+.cursor-default { cursor: default; }
+.cursor-not-allowed { cursor: not-allowed; }
+
+/* Pointer Events */
+.pointer-events-none { pointer-events: none; }
+.pointer-events-auto { pointer-events: auto; }
+
+/* User Select */
+.select-none { user-select: none; }
+.select-text { user-select: text; }
+.select-all { user-select: all; }
+
+/* Mix Blend Modes */
+.mix-blend-multiply { mix-blend-mode: multiply; }
+.mix-blend-overlay { mix-blend-mode: overlay; }
+.mix-blend-screen { mix-blend-mode: screen; }
+
+/* Backdrop Filters */
+.backdrop-blur { backdrop-filter: blur(8px); }
+.backdrop-blur-lg { backdrop-filter: blur(16px); }
+.backdrop-blur-xl { backdrop-filter: blur(24px); }
+
+/* ============================================
+   SHADOW UTILITIES
+   ============================================ */
+
+.shadow-sm { box-shadow: var(--shadow-sm); }
+.shadow-md { box-shadow: var(--shadow-md); }
+.shadow-lg { box-shadow: var(--shadow-lg); }
+.shadow-xl { box-shadow: var(--shadow-xl); }
+.shadow-2xl { box-shadow: var(--shadow-2xl); }
+.shadow-none { box-shadow: none; }
+
+.shadow-glow-cyan { box-shadow: var(--shadow-glow-cyan); }
+.shadow-glow-violet { box-shadow: var(--shadow-glow-violet); }
+
+/* ============================================
+   BORDER UTILITIES
+   ============================================ */
+
+.border { border: 1px solid var(--color-border); }
+.border-0 { border: none; }
+.border-t { border-top: 1px solid var(--color-border); }
+.border-b { border-bottom: 1px solid var(--color-border); }
+.border-l { border-left: 1px solid var(--color-border); }
+.border-r { border-right: 1px solid var(--color-border); }
+
+.border-white\/5 { border-color: rgba(255, 255, 255, 0.05); }
+.border-white\/10 { border-color: rgba(255, 255, 255, 0.1); }
+.border-cyan\/30 { border-color: rgba(57, 181, 74, 0.3); }
+.border-cyan\/50 { border-color: rgba(57, 181, 74, 0.5); }
+
+/* ============================================
+   BACKGROUND UTILITIES
+   ============================================ */
+
+.bg-transparent { background: transparent; }
+.bg-slate-900 { background-color: #0f172a; }
+.bg-slate-800 { background-color: #1e293b; }
+.bg-slate-950 { background-color: #020617; }
+
+.bg-cyan\/10 { background-color: rgba(57, 181, 74, 0.1); }
+.bg-cyan\/20 { background-color: rgba(57, 181, 74, 0.2); }
+.bg-violet\/10 { background-color: rgba(129, 140, 248, 0.1); }
+.bg-green\/10 { background-color: rgba(34, 197, 94, 0.1); }
+.bg-red\/10 { background-color: rgba(239, 68, 68, 0.1); }
+.bg-yellow\/10 { background-color: rgba(234, 179, 8, 0.1); }
+
+/* ============================================
+   RESPONSIVE TABLE WRAPPER
+   ============================================ */
+
+.table-responsive {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive table {
+    min-width: 600px;
+}
+
+/* ============================================
+   FORM CONTROL OVERRIDES
+   ============================================ */
+
+input[type="date"],
+input[type="time"] {
+    color-scheme: dark;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .glass-panel,
+    .glass-card {
+        background: white;
+        border: 1px solid #ddd;
+        box-shadow: none;
+    }
+}
